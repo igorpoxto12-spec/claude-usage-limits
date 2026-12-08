@@ -1,0 +1,5 @@
+{
+  "name": "claude-usage-limits",
+  "owner": { "name": "igorpoxto12-spec" },
+  "plugins": [{ "name": "usage-limits", "source": "./" }]
+}

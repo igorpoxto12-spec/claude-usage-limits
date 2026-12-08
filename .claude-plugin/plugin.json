@@ -1,0 +1,1 @@
+{ "name": "usage-limits", "version": "0.1.0", "description": "Małe okno z limitami wykorzystania (5h, 7 dni), kontekstem i kosztem sesji", "types": "./types/index.d.ts", "license": "MIT" }
